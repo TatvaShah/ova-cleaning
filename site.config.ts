@@ -9,11 +9,12 @@ export const site: SiteConfig = {
   siteUrl: "https://ova-cleaning-ca.vercel.app",
 
   theme: {
+    wordmark: "display",
     preset: "barber-bold-light",
     colors: { accent: "#3d8f8a" },
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: false,
+  showNameWithLogo: true,
 
   hero: {
     eyebrow: "Cleaning in Toronto and the GTA",
