@@ -92,7 +92,7 @@ export const site: SiteConfig = {
     label: "How to book",
     title: "Book a clean",
     intro: "DM to book, or message on WhatsApp at 437-269-0425. OVA Cleaning serves Toronto and the GTA.",
-    headerCtaLabel: "Book on WhatsApp",
+    headerCtaLabel: "Book",
     dmMessage: "Hi OVA Cleaning! I would like to book a cleaning.\nDate:\nBasic, deep, upholstery or carpet:\nAny add-ons:",
     links: [
       { label: "Message on WhatsApp", href: "https://wa.me/14372690425" },
